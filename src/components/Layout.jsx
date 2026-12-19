@@ -112,75 +112,201 @@ export function Header() {
 }
 export function Footer() {
   return (
-    <footer className="bg-navy text-slate-300">
-      <div className="shell grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr]">
-        <div>
-          <div className="flex items-center gap-3">
-            <img
-              src={asset("logos/grcf-crest.png")}
-              alt="GRCF"
-              className="h-16 w-24 rounded bg-white object-contain"
-            />
-            <div className="font-bold text-white">
-              Global Research
-              <br />
-              Conference Forum
+    <footer className="relative overflow-hidden bg-navy text-slate-300">
+
+      {/* Top Accent Border */}
+      <div className="h-1 bg-gradient-to-r from-transparent via-gold to-transparent" />
+
+      {/* Main Footer */}
+      <div className="shell py-12 sm:py-10 lg:py-6">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1.1fr] lg:gap-12">
+
+          {/* Conference Information */}
+          <div className="min-w-0">
+
+            {/* Logo and Conference Name */}
+            <Link
+              to="/"
+              className="group inline-flex items-center gap-4"
+            >
+            
+                <img
+                  src={asset("logos/grcf-crest.png")}
+                  alt="GRCF Logo"
+                  className="h-[72px] w-[72px] object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+            
+
+              <div>
+              <h2 className="text-base sm:text-lg lg:text-xl font-semibold leading-snug tracking-tight text-white">
+  Global Research
+  <span className="block -mt-1 text-gold">
+    Conference Forum
+  </span>
+</h2>
+              </div>
+            </Link>
+
+            {/* Description */}
+            <p className=" max-w-sm text-sm leading-[1.6] text-slate-300">
+              International Conference on Global Business and Emerging
+              Challenges in Management, Humanities, Law, Science & Technology.
+            </p>
+
+            {/* Conference Date and Location */}
+            <div className="mt-2 space-y-2">
+              <div className="flex items-center gap-3 text-sm">
+                <CalendarDays
+                  size={17}
+                  className="shrink-0 text-gold"
+                />
+                <span>{event.dates}</span>
+              </div>
+
+              <div className="flex items-center gap-3 text-sm">
+                <MapPin
+                  size={17}
+                  className="shrink-0 text-gold"
+                />
+                <span>{event.city}</span>
+              </div>
             </div>
           </div>
-          <p className="mt-4 max-w-sm text-sm">
-            International Conference on Global Business and Emerging Challenges
-            in Management, Humanities, Law, Science & Technology.
-          </p>
-          <p className="mt-4 text-sm text-gold">
-            {event.dates} · {event.city}
-          </p>
-        </div>
-        <div>
-          <h3 className="mb-4 font-semibold text-white">
-            Explore the conference
-          </h3>
-          <div className="grid grid-cols-2 gap-2 text-sm">
-            {nav.slice(1).map(([to, label]) => (
-              <Link className="hover:text-gold" key={to} to={to}>
-                {label}
+
+          {/* Navigation Links */}
+          <div className="min-w-0">
+            <h3 className="text-lg font-semibold text-white">
+              Explore Conference
+            </h3>
+
+            <div className="mb-3 mt-3 h-[2px] w-10 bg-gold" />
+
+            <nav
+              aria-label="Footer navigation"
+              className="grid grid-cols-2 gap-x-4 gap-y-3"
+            >
+              {nav.slice(1).map(([to, label]) => (
+                <Link
+                  key={to}
+                  to={to}
+                  className="group flex items-center gap-2 text-sm transition-colors duration-300 hover:text-gold"
+                >
+                  <ChevronRight
+                    size={14}
+                    className="shrink-0 text-gold transition-transform duration-300 group-hover:translate-x-1"
+                  />
+
+                  <span>{label}</span>
+                </Link>
+              ))}
+
+              <Link
+                to="/registration"
+                className="group flex items-center gap-2 text-sm transition-colors duration-300 hover:text-gold"
+              >
+                <ChevronRight
+                  size={14}
+                  className="shrink-0 text-gold transition-transform duration-300 group-hover:translate-x-1"
+                />
+                Registration
               </Link>
-            ))}
-            <Link to="/registration" className="hover:text-gold">
-              Registration
-            </Link>
+            </nav>
           </div>
-        </div>
-        <div className="space-y-3 text-sm">
-          <h3 className="font-semibold text-white">Conference secretariat</h3>
-          <a
-            className="flex gap-2 break-all hover:text-gold"
-            href={"mailto:" + event.email}
-          >
-            <Mail className="shrink-0" size={17} />
-            {event.email}
-          </a>
-          <a className="flex gap-2 hover:text-gold" href="tel:+919545553130">
-            <Phone size={17} />
-            {event.phone}
-          </a>
-          <a
-            className="flex gap-2 hover:text-gold"
-            href={event.map}
-            target="_blank"
-            rel="noreferrer"
-          >
-            <MapPin size={17} />
-            {event.venue}
-          </a>
-        
+
+          {/* Contact Information */}
+          <div className="min-w-0 md:col-span-2 lg:col-span-1">
+            <h3 className="text-lg font-semibold text-white">
+              Conference Secretariat
+            </h3>
+
+            <div className="mb-3 mt-3 h-[2px] w-10 bg-gold" />
+
+            <div className="space-y-3">
+
+              {/* Email */}
+              <a
+                href={`mailto:${event.email}`}
+                className="group flex items-start gap-3"
+              >
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-gold transition-all duration-300 group-hover:border-gold group-hover:bg-gold group-hover:text-navy">
+                  <Mail size={18} />
+                </div>
+
+                <div className="min-w-0">
+                  <p className="mb-1 text-xs text-slate-400">
+                    Email Address
+                  </p>
+
+                  <p className="break-words text-sm transition-colors duration-300 group-hover:text-gold">
+                    {event.email}
+                  </p>
+                </div>
+              </a>
+
+              {/* Phone */}
+              <a
+                href="tel:+919545553130"
+                className="group flex items-start gap-3"
+              >
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-gold transition-all duration-300 group-hover:border-gold group-hover:bg-gold group-hover:text-navy">
+                  <Phone size={18} />
+                </div>
+
+                <div>
+                  <p className="mb-1 text-xs text-slate-400">
+                    Phone Number
+                  </p>
+
+                  <p className="text-sm transition-colors duration-300 group-hover:text-gold">
+                    {event.phone}
+                  </p>
+                </div>
+              </a>
+
+              {/* Venue */}
+              <a
+                href={event.map}
+                target="_blank"
+                rel="noreferrer"
+                className="group flex items-start gap-3"
+              >
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-gold transition-all duration-300 group-hover:border-gold group-hover:bg-gold group-hover:text-navy">
+                  <MapPin size={18} />
+                </div>
+
+                <div>
+                  <p className="mb-1 text-xs text-slate-400">
+                    Conference Venue
+                  </p>
+
+                  <p className="text-sm leading-relaxed transition-colors duration-300 group-hover:text-gold">
+                    {event.venue}
+                  </p>
+                </div>
+              </a>
+            </div>
+          </div>
+
         </div>
       </div>
-      <div className="border-t border-white/10">
-        <div className="shell flex flex-wrap justify-between gap-2 py-5 text-xs">
-          <span>© {event.year} Global Research Conference Forum.</span>
-          <span>
-            May 2027 edition · Details subject to organiser confirmation.
-          </span>
+
+      {/* Bottom Footer */}
+      <div className="border-t border-white/10 bg-black/15">
+        <div className="shell flex flex-col items-center justify-between gap-3 py-5 text-center text-xs leading-relaxed text-slate-400 md:flex-row md:text-left">
+
+          <p>
+            © {event.year}{" "}
+            <span className="font-medium text-slate-200">
+              Global Research Conference Forum.
+            </span>
+          </p>
+
+          <p>
+            <span className="text-gold">May 2027 Edition</span>
+            {" · "}
+            Details subject to organiser confirmation.
+          </p>
+
         </div>
       </div>
     </footer>

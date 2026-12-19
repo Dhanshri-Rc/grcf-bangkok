@@ -3,10 +3,11 @@ import { OrganizerGrid, AcademicGrid } from "../components/PartnerGrid";
 export default function Partners() {
   return (
     <>
-      <PageHero
-        title="Academic partners"
-        subtitle="An international network of universities, professional bodies and research organisations."
-      />
+   <PageHero
+  title="Academic partners"
+  subtitle="An international network of universities, professional bodies and research organisations."
+  backgroundImage={`${import.meta.env.BASE_URL}assets/images/partners.webp`}
+/>
       <section className="section">
         <div className="shell">
           <Note>
