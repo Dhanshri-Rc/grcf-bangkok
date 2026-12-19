@@ -109,7 +109,7 @@ export default function About() {
 
       {/* Publication Partner Section */}
 
-      <section className="bg-cream py-12 md:py-8">
+      <section className="bg-cream py-8 md:py-6">
         <div className="shell">
           <Reveal>
             <div className="group relative isolate overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-500 hover:shadow-lg">
@@ -130,7 +130,7 @@ export default function About() {
 
               {/* Content */}
 
-              <div className="grid items-center gap-7 px-6 py-8 sm:px-8 md:grid-cols-[160px_1fr] md:gap-10 md:px-10 md:py-10 lg:grid-cols-[190px_1fr] lg:px-12">
+              <div className="grid items-center gap-7 px-6 py-8 sm:px-8 md:grid-cols-[160px_1fr] md:gap-10 md:px-10 md:py-8 lg:grid-cols-[190px_1fr] lg:px-12">
 
                 {/* Partner Logo */}
 
@@ -146,17 +146,17 @@ export default function About() {
                 {/* Partner Information */}
 
                 <div className="min-w-0 text-center md:text-left">
-                  <p className="mb-2 flex items-center justify-center gap-3 text-xs font-bold uppercase tracking-[.17em] text-teal md:justify-start">
+                  <p className="mb-1 flex items-center justify-center gap-3 text-xs font-bold uppercase tracking-[.17em] text-teal md:justify-start">
                     <span className="h-[2px] w-8 bg-gold" />
                     Publication Partner
                     <span className="h-px w-8 bg-gold/60" />
                   </p>
 
-                  <h2 className="font-display text-3xl font-bold leading-tight text-navy md:text-4xl">
+                  <h2 className="font-display text-3xl font-bold leading-tight text-navy md:text-3xl">
                     Researcher Connect
                   </h2>
 
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base md:leading-8">
+                  <p className="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base md:leading-6.5">
                     Researcher Connect Innovation and Impact Private Limited
                     (RCI Pvt. Ltd.) is a global organization committed to
                     advancing research, innovation, and academic excellence.
@@ -171,7 +171,7 @@ export default function About() {
                     href="https://researcherconnect.com/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group/btn mt-6 inline-flex items-center justify-center gap-3 rounded-lg bg-navy px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-teal hover:shadow-md"
+                    className="group/btn mt-3 inline-flex items-center justify-center gap-3 rounded-lg bg-navy px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-teal hover:shadow-md"
                   >
                     Learn More
 
@@ -185,7 +185,7 @@ export default function About() {
 
               {/* Bottom Accent */}
 
-              <div className="h-1 bg-gradient-to-r from-navy via-teal to-gold" />
+              {/* <div className="h-1 bg-gradient-to-r from-navy via-teal to-gold" /> */}
             </div>
           </Reveal>
         </div>

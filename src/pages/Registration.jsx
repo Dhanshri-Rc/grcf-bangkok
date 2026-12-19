@@ -17,6 +17,9 @@ import {
   Users,
   Shirt,
   Info,
+  CreditCard,
+  Wallet,
+  ShieldCheck,
 } from "lucide-react";
 
 import { PageHero, Heading, Reveal } from "../components/Shared";
@@ -77,7 +80,7 @@ function SelectField({
         name={name}
         required={required}
         className={inputClass}
-        defaultValue=""
+        {...(props.value === undefined ? { defaultValue: "" } : {})}
         {...props}
       >
         <option value="" disabled>
@@ -227,11 +230,6 @@ function RegistrationForm() {
 
     setError("");
     setRegistrationId("");
-
-    if (!formData.getAll("attendanceDays").length) {
-      setError("Please select at least one conference attendance date.");
-      return;
-    }
 
     const apiUrl = import.meta.env.VITE_REGISTRATION_API_URL;
 
@@ -512,74 +510,163 @@ function RegistrationForm() {
 
       
 
-          {/* ================= REGISTRATION TYPE ================= */}
+          {/* ================= REGISTRATION FEE & PAYMENT ================= */}
 
-          <FormSection icon={Users} title="Registration type">
-            <div className="grid gap-4 sm:grid-cols-2">
+          <FormSection icon={CreditCard} title="Registration fee & payment">
+            <p className="mb-5 text-sm leading-relaxed text-slate-600">
+              Select your registration category. Applicable fees and payment
+              instructions will be communicated by the conference secretariat.
+            </p>
+
+            <div className="space-y-4">
               {[
                 {
                   value: "Personal",
-                  name: "Personal registration",
-                  description: "Register as an individual participant.",
+                  title: "Conference Registration Fee (Personal)",
+                  description: "For individual researchers, academicians and delegates.",
                   icon: UserRound,
                 },
                 {
                   value: "Corporate",
-                  name: "Corporate registration",
-                  description: "Register on behalf of an organization.",
+                  title: "Conference Registration Fee (Corporate)",
+                  description: "For organizations, institutions and group participants.",
                   icon: Building2,
                 },
-              ].map(({ value, name, description, icon: Icon }) => (
+              ].map(({ value, title, description, icon: Icon }) => (
                 <label
                   key={value}
-                  className={`relative cursor-pointer rounded-xl border p-5 transition-all duration-300 hover:border-teal ${
+                  className={`block cursor-pointer rounded-xl border p-4 transition-all duration-300 hover:border-teal sm:p-5 ${
                     registrationType === value
                       ? "border-teal bg-teal/5 ring-1 ring-teal"
-                      : "border-slate-200"
+                      : "border-slate-200 bg-white"
                   }`}
                 >
-                  <input
-                    type="radio"
-                    name="registrationType"
-                    value={value}
-                    checked={registrationType === value}
-                    onChange={(e) => setRegistrationType(e.target.value)}
-                    className="absolute right-4 top-4 h-4 w-4 accent-teal"
-                  />
+                  <div className="flex items-start gap-3 sm:items-center sm:gap-4">
+                    <input
+                      type="radio"
+                      name="registrationType"
+                      value={value}
+                      checked={registrationType === value}
+                      onChange={(e) => setRegistrationType(e.target.value)}
+                      className="mt-1 h-4 w-4 shrink-0 accent-teal sm:mt-0"
+                      required
+                    />
 
-                  <Icon className="mb-3 text-teal" size={27} />
+                    <div className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-teal/10 text-teal sm:flex">
+                      <Icon size={23} />
+                    </div>
 
-                  <h3 className="pr-4 text-sm font-bold text-navy">
-                    {name}
-                  </h3>
-
-                  <p className="mt-2 text-xs leading-relaxed text-slate-500">
-                    {description}
-                  </p>
+                    <div className="min-w-0 flex-1">
+                      <h3 className="text-sm font-bold text-navy">{title}</h3>
+                      <p className="mt-1 text-xs leading-relaxed text-slate-500">
+                        {description}
+                      </p>
+                      <p className="mt-2 text-xs font-semibold text-teal">
+                        Fee to be announced
+                      </p>
+                    </div>
+                  </div>
                 </label>
               ))}
             </div>
 
             {registrationType === "Corporate" ? (
-              <div className="mt-5">
+              <div className="mt-5 rounded-lg border border-slate-200 bg-cream p-4">
                 <SelectField
                   label="Number of participants"
                   name="participantCount"
-                  options={Array.from(
-                    { length: 20 },
-                    (_, index) => String(index + 1)
-                  )}
+                  options={Array.from({ length: 20 }, (_, index) => String(index + 1))}
+                  defaultValue="1"
                   required
                 />
-
                 <p className="mt-2 text-xs text-slate-500">
-                  Provide additional participant details to the
-                  secretariat if requested.
+                  Select the total number of participants from your organization.
                 </p>
               </div>
             ) : (
               <input type="hidden" name="participantCount" value="1" />
             )}
+
+            {/* Preferred Payment Method */}
+
+            <div className="mt-6">
+              <div className="mb-4 flex items-center gap-2">
+                <Wallet size={19} className="text-teal" />
+                <h3 className="text-sm font-bold text-navy">
+                  Preferred payment method
+                </h3>
+              </div>
+
+              <SelectField
+                label="Payment method"
+                name="paymentMethod"
+                options={[
+                  "Online Payment (if available)",
+                  "Bank Transfer (if available)",
+                  "International Payment (if available)",
+                  "Decide Later",
+                ]}
+                required
+              />
+              <p className="mt-2 text-xs text-slate-500">
+                Available payment methods will be confirmed by the organizers.
+              </p>
+            </div>
+
+            {/* Payment Summary */}
+
+            <div className="mt-6 overflow-hidden rounded-xl border border-slate-200">
+              <div className="bg-navy px-5 py-4">
+                <h3 className="flex items-center gap-2 font-semibold text-white">
+                  <ClipboardList size={19} className="text-gold" />
+                  Payment Summary
+                </h3>
+              </div>
+
+              <div className="space-y-4 bg-cream p-5">
+                <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+                  <span className="text-slate-600">Registration category</span>
+                  <span className="font-semibold text-navy">{registrationType}</span>
+                </div>
+
+                <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+                  <span className="text-slate-600">Registration fee</span>
+                  <span className="font-semibold text-navy">To be announced</span>
+                </div>
+
+                <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+                  <span className="text-slate-600">Payment status</span>
+                  <span className="rounded-full bg-gold/20 px-3 py-1 text-xs font-semibold text-navy">
+                    Awaiting Payment Instructions
+                  </span>
+                </div>
+
+                <div className="border-t border-slate-300" />
+
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="font-display text-lg font-bold text-navy">
+                    Total payable
+                  </span>
+                  <span className="text-sm font-bold text-teal sm:text-base">
+                    To be announced
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div className="mt-5 flex items-start gap-3 rounded-lg border-l-4 border-gold bg-cream p-4">
+              <ShieldCheck size={23} className="mt-0.5 shrink-0 text-teal" />
+              <div>
+                <h4 className="text-sm font-bold text-navy">
+                  Important payment information
+                </h4>
+                <p className="mt-1 text-xs leading-relaxed text-slate-600 sm:text-sm">
+                  No payment is collected through this form. Official fees and
+                  payment instructions will be shared by the conference
+                  secretariat. Please use only authorized payment channels.
+                </p>
+              </div>
+            </div>
           </FormSection>
 
           {/* ================= PAPER DETAILS ================= */}
