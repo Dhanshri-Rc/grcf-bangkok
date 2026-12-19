@@ -76,6 +76,16 @@ export const committee = [
     "Director, Research and Publication Office, University of Batangas, Philippines",
   ],
   [
+  "Dr. Dharmesh Dhabliya",
+  "Conference Organizing Secretary",
+  "CEO & Director, Researcher Connect Innovation and Impact Pvt. Ltd., India",
+],
+[
+  "Prof. Yogesh Nagargoge",
+  "Conference Organizing Secretary",
+  "Director & CMO, Researcher Connect Innovation and Impact Pvt. Ltd., India",
+],
+  [
     "Prof. Dr. Prakash Divakaran",
     "Conference Chairman",
     "Vice Chancellor, Himalayan University, India",
@@ -122,11 +132,7 @@ export const speakers = [
     "Dean, Department of Political Science & Government, Suan Sunandha Rajabhat University",
     "Presidential Address",
   ],
-  [
-    "Dr. Dharmesh Dhabliya",
-    "President, SIARE Society; CEO & Director, Researcher Connect Innovation and Impact Pvt. Ltd.",
-    "Guest of Honour",
-  ],
+ 
   [
     "Amb. Dr. Smily Mukta Ghoshal",
     "Founder and CEO, Natural Beauty, USA",
@@ -152,11 +158,7 @@ export const speakers = [
     "Vice Chancellor, Arunodhaya University, India",
     "Invited speaker",
   ],
-  [
-    "Prof. Yogesh Nagargoge",
-    "Director & CMO, Researcher Connect Innovation and Impact Pvt. Ltd.",
-    "Invited speaker",
-  ],
+ 
   [
     "Dr. Anju Lekshmi S",
     "Consultant Psychologist & Social Worker, Kerala",
