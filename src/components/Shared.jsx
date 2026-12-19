@@ -139,7 +139,7 @@ export function Heading({
       <h2 className="heading">{title}</h2>
 
       {children && (
-        <p className="mt-4 text-slate-600">{children}</p>
+        <p className="mt-3 text-slate-600">{children}</p>
       )}
     </div>
   );

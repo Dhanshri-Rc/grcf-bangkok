@@ -13,7 +13,7 @@ export default function Venue() {
         <div className="shell grid gap-9 lg:grid-cols-2">
           <div>
             <Heading label="Conference venue" title={event.venue} />
-            <p className="mb-6 text-slate-600">
+            <p className="mb-3 text-slate-600">
               The May conference is planned for this venue in Bangkok, Thailand.
               Please confirm the meeting room and accommodation arrangements
               with the secretariat before making travel plans.
@@ -35,16 +35,28 @@ export default function Venue() {
               Open in Google Maps <ExternalLink size={16} />
             </a>
           </div>
-          <div className="overflow-hidden rounded-xl bg-cream">
-            <img
-              className="h-72 w-full object-cover"
-              src={asset("images/bangkok.webp")}
-              alt="Illustrative view of Bangkok at dusk"
-            />
-            <p className="px-4 py-2 text-xs text-slate-500">
-              Illustrative Bangkok city image, not a photograph of the hotel.
-            </p>
-          </div>
+       <div className="group relative min-h-[280px] overflow-hidden rounded-2xl shadow-soft sm:min-h-[350px] lg:min-h-[400px]">
+  <img
+    src={asset("images/Ambassador Hotel Bangkok at twilight.png")}
+    alt="Ambassador Hotel Bangkok exterior"
+    className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+  />
+
+  {/* Bottom Gradient */}
+  <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-navy/90 to-transparent" />
+
+  {/* Venue Name */}
+  <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-6">
+    {/* <h3 className="text-lg font-semibold text-white sm:text-xl">
+      {event.venue}
+    </h3> */}
+
+    <p className="mt-1 flex items-center gap-2 text-sm text-white/80">
+      <MapPin size={16} className="text-gold" />
+      {event.city}
+    </p>
+  </div>
+</div>
         </div>
       </section>
       <section className="section bg-cream">
