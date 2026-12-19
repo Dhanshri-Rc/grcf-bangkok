@@ -70,7 +70,7 @@ export default function Home() {
         <div className="shell grid grid-cols-2 gap-4 py-7 lg:grid-cols-4">
           {[
             [CalendarDays, "2 days", "Interdisciplinary exchange"],
-            [BookOpenCheck, "5 focus areas", "Research & innovation"],
+            [BookOpenCheck, "8 focus areas", "Research & innovation"],
             [Globe2, "Global dialogue", "International academic network"],
             [Users, "Academic community", "Scholars & professionals"],
           ].map(([Icon, a, b]) => (
@@ -149,28 +149,7 @@ export default function Home() {
           </Reveal>
         </div>
       </section>
-      {/* <section className="bg-cream py-14">
-        <div className="shell">
-          <Reveal>
-            <Heading
-              label="Global participation"
-              title="A truly international exchange"
-            >
-              Countries represented in the previous edition.
-            </Heading>
-            <div className="flex flex-wrap gap-3">
-              {countries.map((c) => (
-                <span
-                  key={c}
-                  className="rounded-md border border-slate-200 bg-white px-5 py-3 text-sm font-semibold"
-                >
-                  {c}
-                </span>
-              ))}
-            </div>
-          </Reveal>
-        </div>
-      </section> */}
+  
       <CTA />
     </>
   );

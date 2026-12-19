@@ -10,7 +10,7 @@ export const event = {
     "Navigating the Future: Innovative Solutions & Multidisciplinary Approaches to Global Business & Societal Challenges",
   email: "info@globalresearchconference.com",
   alternateEmail: "globalresearchconference@gmail.com",
-  phone: "+91 9545553130",
+  phone: "+91 73873 55544",
   secondPhone: "+91 9423573130",
   website: "https://www.globalresearchconference.com",
   map: "https://www.google.com/maps/search/?api=1&query=Ambassador+Hotel+Bangkok+Thailand",
@@ -18,16 +18,13 @@ export const event = {
 export const asset = (path) => import.meta.env.BASE_URL + "assets/" + path;
 export const logo = (id) => asset("logos/logo-" + id + ".png");
 export const organizers = [
-  {
-    name: "College of Government and Politics",
-    sub: "Suan Sunandha Rajabhat University, Thailand",
-    logo: 94,
-  },
+ { name: "Researcher Connect", sub: "Nagpur, India", logo: 142},
   {
     name: "International Council of Jurists",
     sub: "London, United Kingdom",
     logo: 99,
   },
+   
   { name: "Rajapark Institute", sub: "Bangkok, Thailand", logo: 95 },
   {
     name: "International Journalists and Media Network Association",
@@ -48,7 +45,7 @@ export const partners = [
   [119, "Central University of Kerala"],
   [109, "Himalayan University"],
   [120, "D Y Patil University, Navi Mumbai"],
-  [142, "Researcher Connect"],
+
   [108, "Research Junction"],
   [124, "Sinhgad Institutes"],
   [127, "Aryavart"],
@@ -58,7 +55,8 @@ export const partners = [
   [134, "International Journal of Multidisciplinary Studies"],
   [140, "University of Perpetual Help System DALTA"],
   [143, "University of Batangas"],
-  
+    [94, "Suan Sunandha Rajabhat University"],
+ 
  
 ];
 export const committee = [
@@ -236,7 +234,41 @@ export const tracks = [
       "Inclusive growth & sustainable communities",
     ],
   },
+  {
+  title: "Education & Academic Innovation",
+  icon: "graduation",
+  desc: "Digital learning, educational technology and innovative teaching practices.",
+  topics: [
+    "Digital education and e-learning",
+    "Curriculum development",
+    "Educational technology",
+    "Higher education and academic innovation",
+  ],
+},
+{
+  title: "Healthcare & Public Health",
+  icon: "health",
+  desc: "Healthcare management, medical innovation and sustainable public health solutions.",
+  topics: [
+    "Public health and epidemiology",
+    "Healthcare management",
+    "Medical technology and innovation",
+    "Health informatics",
+  ],
+},
+{
+  title: "Global Economics & International Relations",
+  icon: "globe",
+  desc: "International trade, economic development and global cooperation.",
+  topics: [
+    "International trade and economics",
+    "Globalisation and emerging markets",
+    "International relations",
+    "Economic policy and development",
+  ],
+},
 ];
+
 export const objectives = [
   "Present original research and innovative practices across disciplines.",
   "Examine global business challenges and implications for industries and society.",

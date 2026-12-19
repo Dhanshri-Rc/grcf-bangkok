@@ -245,7 +245,7 @@ export function Footer() {
 
               {/* Phone */}
               <a
-                href="tel:+919545553130"
+                href="tel:+917387355544"
                 className="group flex items-start gap-3"
               >
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-gold transition-all duration-300 group-hover:border-gold group-hover:bg-gold group-hover:text-navy">
@@ -297,7 +297,7 @@ export function Footer() {
           <p>
             © {event.year}{" "}
             <span className="font-medium text-slate-200">
-              Global Research Conference Forum.
+             Researcher Connect. Global Research Conference Forum.
             </span>
           </p>
 
