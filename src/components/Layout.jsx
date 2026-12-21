@@ -35,7 +35,7 @@ export function Header() {
         <div className="shell flex min-h-[80px] items-center justify-between gap-4">
           <Link to="/" className="flex shrink-0 items-center gap-3">
             <img
-              src={asset("logos/siare-logo.webp")}
+              src={asset("images/SIARE research and education crest.png")}
               alt="SIARE logo"
               className="h-12 w-16 object-contain"
             />
@@ -131,7 +131,7 @@ export function Footer() {
             >
             
                 <img
-                  src={asset("logos/siare-logo.webp")}
+                  src={asset("images/SIARE research and education crest.png")}
                   alt="SIARE Logo"
                   className="h-[72px] w-[72px] object-contain transition-transform duration-300 group-hover:scale-105"
                 />
