@@ -190,7 +190,7 @@ export default function Committee() {
       <PageHero
         title="Committee & Speakers"
         subtitle="Academic leadership and expertise across institutions and disciplines."
-        backgroundImage={`${import.meta.env.BASE_URL}assets/images/committee.png`}
+        backgroundImage={`${import.meta.env.BASE_URL}assets/images/committee.webp`}
       />
 
       {/* ================= IMPORTANT NOTE ================= */}
