@@ -6,7 +6,7 @@ export default function Tracks() {
       <PageHero
         title="Conference tracks"
         subtitle="Multidisciplinary research responding to global business and societal challenges."
-          backgroundImage={`${import.meta.env.BASE_URL}assets/images/tracks.png`}
+          backgroundImage={`${import.meta.env.BASE_URL}assets/images/tracks.webp`}
       />
       <section className="section">
         <div className="shell">

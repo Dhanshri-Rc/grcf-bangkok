@@ -979,7 +979,7 @@ export default function Registration({ paper = false }) {
             ? "Get in touch with the secretariat regarding your research contribution."
             : "Join an international community of researchers, academicians and industry professionals in Bangkok."
         }
-        backgroundImage={`${import.meta.env.BASE_URL}assets/images/registration.png`}
+        backgroundImage={`${import.meta.env.BASE_URL}assets/images/registration.webp`}
       />
 
       <section className="section bg-cream">
