@@ -14,7 +14,7 @@ export const event = {
   map: "https://www.google.com/maps/search/?api=1&query=Ambassador+Hotel+Bangkok+Thailand",
 };
 export const asset = (path) => import.meta.env.BASE_URL + "assets/" + path;
-export const logo = (id) => asset("logos/logo-" + id + ".png");
+export const logo = (id) => asset("logos/logo-" + id + ".webp");
 export const organizers = [
 
   {
