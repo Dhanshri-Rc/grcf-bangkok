@@ -167,7 +167,7 @@ export default function RegistrationForm() {
 
         <p className="mt-2 text-sm text-white/75">
           Complete the details below to register your interest
-          in GRCF Bangkok 2027.
+          in SIARE Bangkok 2027.
         </p>
       </div>
 

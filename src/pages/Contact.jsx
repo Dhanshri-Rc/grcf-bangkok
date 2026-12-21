@@ -18,14 +18,14 @@ export default function Contact() {
               title="We’re here to help"
             />
             <div>
-              <h3 className="font-bold">Global Research Conference Forum</h3>
+              <h3 className="font-bold">SIARE</h3>
               <p className="mt-1 text-sm text-slate-600">
-                Infinite Global Research Conference Private Limited
+                Society of Integrated Academic Research and Education
               </p>
               <p className="mt-2 flex items-start gap-2 text-sm">
                 <MapPin size={18} className="shrink-0 text-teal" />
-                Plot No. RL-32, Shrifal Building, G Block, Sambhaji Nagar,
-                Chinchwad MIDC, Pune 411019, India.
+                109/C, Sukhdev Nagar Ex2, Airport Rd, Indore,
+                Madhya Pradesh 452005, India.
               </p>
             </div>
             <div className="space-y-3 text-sm">
@@ -37,25 +37,11 @@ export default function Contact() {
                 {event.email}
               </a>
               <a
-                className="flex items-center gap-2 break-all hover:text-teal"
-                href={"mailto:" + event.alternateEmail}
-              >
-                <Mail size={18} className="shrink-0 text-teal" />
-                {event.alternateEmail}
-              </a>
-              <a
                 className="flex items-center gap-2 hover:text-teal"
-                href="tel:+919545553130"
+                href="tel:+917387355544"
               >
                 <Phone size={18} className="text-teal" />
                 {event.phone}
-              </a>
-              <a
-                className="flex items-center gap-2 hover:text-teal"
-                href="tel:+919423573130"
-              >
-                <Phone size={18} className="text-teal" />
-                {event.secondPhone}
               </a>
               <a
                 className="flex items-center gap-2 text-teal"
@@ -64,11 +50,11 @@ export default function Contact() {
                 rel="noreferrer"
               >
                 <Globe2 size={18} />
-                www.globalresearchconference.com
+                siaresociety.org
               </a>
               <a
                 className="btn-light mt-3"
-                href="https://wa.me/919545553130"
+                href="https://wa.me/917387355544"
                 target="_blank"
                 rel="noreferrer"
               >

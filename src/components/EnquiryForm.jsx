@@ -30,7 +30,7 @@ export default function EnquiryForm({ type = "registration" }) {
         ? "Paper submission enquiry"
         : isContact
           ? "Conference enquiry"
-          : "Registration enquiry") + " – GRCF Bangkok 2027";
+          : "Registration enquiry") + " – SIARE Bangkok 2027";
     const body = [
       "Dear Conference Secretariat,",
       "",

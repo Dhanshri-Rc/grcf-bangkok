@@ -8,11 +8,9 @@ export const event = {
   city: "Bangkok, Thailand",
   theme:
     "Navigating the Future: Innovative Solutions & Multidisciplinary Approaches to Global Business & Societal Challenges",
-  email: "info@globalresearchconference.com",
-  alternateEmail: "globalresearchconference@gmail.com",
-  phone: "+91 73873 55544",
-  secondPhone: "+91 9423573130",
-  website: "https://www.globalresearchconference.com",
+  email: "contact@siaresociety.org",
+  phone: "+91 738 735 5544",
+  website: "https://siaresociety.org",
   map: "https://www.google.com/maps/search/?api=1&query=Ambassador+Hotel+Bangkok+Thailand",
 };
 export const asset = (path) => import.meta.env.BASE_URL + "assets/" + path;
@@ -33,7 +31,7 @@ export const organizers = [
   },
   { name: "Himalayan University", sub: "India", logo: 98 },
   {
-    name: "Global Research Conference Forum",
+    name: "Society of Integrated Academic Research and Education (SIARE)",
     sub: "Academic collaboration",
     logo: 92,
   },

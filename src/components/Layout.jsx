@@ -35,12 +35,12 @@ export function Header() {
         <div className="shell flex min-h-[80px] items-center justify-between gap-4">
           <Link to="/" className="flex shrink-0 items-center gap-3">
             <img
-              src={asset("logos/grcf-crest.png")}
-              alt="GRCF logo"
+              src={asset("logos/siare-logo.webp")}
+              alt="SIARE logo"
               className="h-12 w-16 object-contain"
             />
             <span className="border-l border-slate-200 pl-3 text-[13px] font-black leading-tight text-navy">
-              GRCF BANGKOK
+              SIARE BANGKOK
               <span className="block text-xs font-semibold tracking-[.12em] text-teal">
                 2027 CONFERENCE
               </span>
@@ -131,17 +131,17 @@ export function Footer() {
             >
             
                 <img
-                  src={asset("logos/grcf-crest.png")}
-                  alt="GRCF Logo"
+                  src={asset("logos/siare-logo.webp")}
+                  alt="SIARE Logo"
                   className="h-[72px] w-[72px] object-contain transition-transform duration-300 group-hover:scale-105"
                 />
             
 
               <div>
               <h2 className="text-base sm:text-lg lg:text-xl font-semibold leading-snug tracking-tight text-white">
-  Global Research
+  Society of Integrated Academic
   <span className="block -mt-1 text-gold">
-    Conference Forum
+    Research and Education
   </span>
 </h2>
               </div>
@@ -297,7 +297,7 @@ export function Footer() {
           <p>
             © {event.year}{" "}
             <span className="font-medium text-slate-200">
-             Researcher Connect. Global Research Conference Forum.
+             Researcher Connect. SIARE.
             </span>
           </p>
 
@@ -318,7 +318,7 @@ export function ScrollTop() {
     window.scrollTo(0, 0);
     document.title =
       (nav.find(([to]) => to === pathname)?.[1] || "Registration") +
-      " | GRCF Bangkok 2027";
+      " | SIARE Bangkok 2027";
   }, [pathname]);
   return null;
 }

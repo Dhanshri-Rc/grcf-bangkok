@@ -1,4 +1,4 @@
-# GRCF Bangkok 2027
+# SIARE Bangkok 2027
 
 Responsive, multi-page conference website built with React 18, Vite 5, Tailwind CSS 3, React Router, Framer Motion and Lucide React.
 
