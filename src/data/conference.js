@@ -16,13 +16,18 @@ export const event = {
 export const asset = (path) => import.meta.env.BASE_URL + "assets/" + path;
 export const logo = (id) => asset("logos/logo-" + id + ".png");
 export const organizers = [
- { name: "Researcher Connect", sub: "Nagpur, India", logo: 142},
+
   {
     name: "International Council of Jurists",
     sub: "London, United Kingdom",
     logo: 99,
   },
-   
+   {
+    name: "Society of Integrated Academic Research and Education (SIARE)",
+    sub: "Academic collaboration",
+    logo: 92,
+  },
+    { name: "Researcher Connect", sub: "Nagpur, India", logo: 142},
   { name: "Rajapark Institute", sub: "Bangkok, Thailand", logo: 95 },
   {
     name: "International Journalists and Media Network Association",
@@ -30,11 +35,7 @@ export const organizers = [
     logo: 137,
   },
   { name: "Himalayan University", sub: "India", logo: 98 },
-  {
-    name: "Society of Integrated Academic Research and Education (SIARE)",
-    sub: "Academic collaboration",
-    logo: 92,
-  },
+ 
 ];
 export const partners = [
   [118, "Mangalayatan University"],
