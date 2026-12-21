@@ -8,7 +8,7 @@ export default function Contact() {
       <PageHero
         title="Contact us"
         subtitle="Connect with the conference secretariat for registration, submissions and venue enquiries."
-        backgroundImage={`${import.meta.env.BASE_URL}assets/images/contact.png`}
+        backgroundImage={`${import.meta.env.BASE_URL}assets/images/contact.webp`}
       />
       <section className="section">
         <div className="shell grid gap-10 lg:grid-cols-[.8fr_1.2fr]">

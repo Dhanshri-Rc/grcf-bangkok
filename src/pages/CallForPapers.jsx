@@ -8,7 +8,7 @@ export default function CallForPapers() {
       <PageHero
         title="Call for papers"
         subtitle="Share original, evidence-based research that advances knowledge and addresses contemporary challenges."
-        backgroundImage={`${import.meta.env.BASE_URL}assets/images/callforpaper.png`}
+        backgroundImage={`${import.meta.env.BASE_URL}assets/images/callforpaper.webp`}
       />
       <section className="section">
         <div className="shell">

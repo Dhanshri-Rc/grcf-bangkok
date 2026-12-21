@@ -7,7 +7,7 @@ export default function Venue() {
       <PageHero
         title="Venue & destination"
         subtitle="Experience Bangkok, a meeting point for culture, hospitality and international knowledge exchange."
-        backgroundImage={`${import.meta.env.BASE_URL}assets/images/venue.png`}
+        backgroundImage={`${import.meta.env.BASE_URL}assets/images/venue.webp`}
       />
       <section className="section">
         <div className="shell grid gap-9 lg:grid-cols-2">
@@ -37,7 +37,7 @@ export default function Venue() {
           </div>
        <div className="group relative min-h-[280px] overflow-hidden rounded-2xl shadow-soft sm:min-h-[350px] lg:min-h-[400px]">
   <img
-    src={asset("images/Ambassador Hotel Bangkok at twilight.png")}
+    src={asset("images/Ambassador Hotel Bangkok at twilight.webp")}
     alt="Ambassador Hotel Bangkok exterior"
     className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
   />

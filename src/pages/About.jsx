@@ -11,7 +11,7 @@ export default function About() {
       <PageHero
         title="About the conference"
         subtitle={event.fullName}
-        backgroundImage={`${import.meta.env.BASE_URL}assets/images/about.png`}
+        backgroundImage={`${import.meta.env.BASE_URL}assets/images/about.webp`}
       />
 
       {/* About the Conference */}
@@ -118,7 +118,7 @@ export default function About() {
 
               <div className="absolute inset-y-0 right-0 -z-20 w-full md:w-[65%]">
                 <img
-                  src={asset("logos/logo-142.png")}
+                  src={asset("logos/logo-142.webp")}
                   alt=""
                   className="h-full w-full object-cover object-right opacity-40 transition-transform duration-700 group-hover:scale-105"
                 />
@@ -136,7 +136,7 @@ export default function About() {
 
                 <div className="flex items-center justify-center">
                   <img
-                    src={asset("logos/logo-142.png")}
+                    src={asset("logos/logo-142.webp")}
                     alt="Researcher Connect"
                     loading="lazy"
                     className="h-28 w-36 object-contain transition-transform duration-500 group-hover:scale-105 sm:h-36 sm:w-40 lg:h-40 lg:w-44"

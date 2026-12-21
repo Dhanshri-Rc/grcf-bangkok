@@ -111,6 +111,7 @@ export default function Home() {
                 className="h-[340px] w-full object-cover transition duration-700 hover:scale-105"
               />
             </div>
+            
           </Reveal>
           <Reveal>
             <Heading

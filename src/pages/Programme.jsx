@@ -9,7 +9,7 @@ export default function Programme() {
       <PageHero
         title="Conference programme"
         subtitle="Two days of academic exchange, technical presentations and networking."
-          backgroundImage={`${import.meta.env.BASE_URL}assets/images/program.png`}
+          backgroundImage={`${import.meta.env.BASE_URL}assets/images/program.webp`}
       />
       <section className="section">
         <div className="shell max-w-5xl">
