@@ -133,7 +133,7 @@ export function Footer() {
                 <img
                   src={asset("images/SIARE research and education crest.png")}
                   alt="SIARE Logo"
-                  className="h-[72px] w-[72px] object-contain transition-transform duration-300 group-hover:scale-105"
+                  className="h-[78px] w-[78px] object-contain transition-transform duration-300 group-hover:scale-105"
                 />
             
 
